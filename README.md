@@ -53,7 +53,7 @@ What you get in exchange for the small size:
 
 ### First launch
 
-1. Install the app and tap the icon.
+1. Install and open the app.
 2. Grant **Display over other apps** when prompted — this is what the 
    floating bubble needs. Without it, tabs can't persist across apps.
 3. Optionally grant **Notifications** — used for download completion and 
